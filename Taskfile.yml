@@ -2,6 +2,7 @@ version: "3"
 
 includes:
   git: .crepidoma/taskfiles/git
+  graph: .crepidoma/taskfiles/graph
   repo: .crepidoma/taskfiles/repo
 
 vars:
